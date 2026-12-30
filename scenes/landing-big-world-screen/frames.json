@@ -36,5 +36,11 @@
                       "file":  "slot-9-e51e49df05605701ad98c26356c32fe1e916d6008246c095461bdcef651a4e58.png",
                       "label":  "LSVR Podcast Studio 1.png"
                   }
-              ]
+              ],
+    "additionalSlots":  [
+                            {
+                                "file":  "slot-10-a04c6c63ee6f786fb060978c64745fbda964cb07425faeae6c7af18e4a280480.png",
+                                "label":  "LSVR Lazy River Day Logo.png"
+                            }
+                        ]
 }
